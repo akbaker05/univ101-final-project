@@ -1,0 +1,123 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Segoe UI', sans-serif;
+    background:#f4f6f9;
+    color:#333;
+    line-height:1.7;
+}
+
+nav{
+    background:#002E5D;
+    padding:15px;
+    position:sticky;
+    top:0;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+nav li{
+    margin:0 15px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#7ec8ff;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+    background:linear-gradient(135deg,#002E5D,#0057A8);
+    color:white;
+}
+
+.hero img{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid white;
+    margin-bottom:20px;
+}
+
+.container{
+    width:85%;
+    max-width:1200px;
+    margin:auto;
+    padding:50px 0;
+}
+
+.page-image{
+    width:100%;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+    margin:25px 0;
+}
+
+.card-container{
+    display:flex;
+    gap:25px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.card{
+    flex:1;
+    min-width:250px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+
+.card h3{
+    color:#002E5D;
+    margin-bottom:10px;
+}
+
+.gallery-photo{
+    width:100%;
+    max-width:800px;
+    border-radius:15px;
+    display:block;
+    margin:auto;
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+}
+
+.caption{
+    text-align:center;
+    margin-top:15px;
+    font-size:1.1rem;
+}
+
+footer{
+    background:#002E5D;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+.small-image{
+    width:60%;
+    max-width:500px;
+    display:block;
+    margin:25px auto;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+}
